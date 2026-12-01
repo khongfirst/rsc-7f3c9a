@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": 2,
+  "channels": [
+    {
+      "number": 23,
+      "website": "https://www.workpointtv.com/live"
+    },
+    {
+      "number": 24,
+      "website": "https://www.true4u.com/live/"
+    },
+    {
+      "number": 25,
+      "website": "https://www.gmm25.com/live.html?v=1"
+    },
+    {
+      "number": 29,
+      "website": "https://monomaxsports.tv/mono29_livetv/"
+    },
+    {
+      "number": 34,
+      "website": "https://www.amarintv.com/live"
+    }
+  ]
+}
