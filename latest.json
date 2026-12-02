@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "apkUrl": "https://github.com/khongfirst/rsc-7f3c9a/releases/download/v30/package-30.apk",
-  "sha256": "61539e1befa75261bd1b6bafaf447bc9d6716ade013d3a450b03c5312862a58f",
-  "versionName": "1.29"
+  "versionCode": 31,
+  "sha256": "2cff933cdaf8adaa8b4e9dcb8a9efc72f8b85a937afa613fd39bb84c5c708ef6",
+  "versionName": "1.30",
+  "apkUrl": "https://github.com/khongfirst/rsc-7f3c9a/releases/download/v31/package-31.apk"
 }
